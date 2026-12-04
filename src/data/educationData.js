@@ -28,9 +28,10 @@ export const educationData = [
       { es: 'Diseñador de interfaz gráfica', en: 'GUI Design' },
       { es: 'Bases de Datos Relacionales', en: 'Relational Databases' },
       { es: 'Analísta de Requisitos', en: 'Requirements Analysis' },
+      { es: 'Ingeniería de Software', en: 'Software Engineering' },
     ],
     icon: gorroIcon,
-    progress: { creditsCompleted: 64, creditsTotal: 96 }, // Ejemplo de progreso académico
+    progress: { creditsCompleted: 80, creditsTotal: 96 }, // Ejemplo de progreso académico
     creditsLabel: { es: 'créditos', en: 'credits' },
     credentialUrl: null, // TODO: link real si aplica
   },
