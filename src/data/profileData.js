@@ -22,8 +22,8 @@ export const profile = {
     // Para agregar una hoja de vida distinta por idioma, pongo un
     // segundo PDF (ej. Resume-Ronald-EN.pdf) y uso href/downloadName
     // como objetos {es, en} igual que los demás campos.
-    href: '/Hoja-de-Vida-Ronald.pdf',
-    downloadName: 'Hoja-de-Vida-Ronald.pdf',
+    href: '/Hoja_de_Vida_Ronald.pdf',
+    downloadName: 'Hoja_de_Vida_Ronald.pdf',
   },
 };
 
